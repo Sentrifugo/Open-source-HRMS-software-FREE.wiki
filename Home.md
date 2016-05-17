@@ -35,6 +35,7 @@ To enable access to important features effortlessly, shortcuts are introduced in
 * It is easy to access modules. Hence, saving time by avoiding tiresome navigation through the menus
 * All the regularly used features of modules can be available in one place
 * Configuration can be done any time and once configured remains forever
+
 ### Widgets
 **With Widgets:**
 * All the regularly used data grids across the menus can be made available at one place
