@@ -41,7 +41,9 @@ To enable access to important features effortlessly, shortcuts are introduced in
 * All the regularly used data grids across the menus can be made available at one place
 * Eligible users can perform add, edit and delete actions on the data records directly from the data grids displayed
 * Configuration can be done any time and once configured remains forever
+
 ### Organization Structure
 Organization Structure determines the information flow between different managerial levels. It provides a clear representation of an organization’s business units and the departments associated with each business unit.
+
 ### User Management
 User Management enables easy creation and managing of users and gives the flexibility to configure the user privileges, any time. The default role groups that come with the application, have the privileges already associated with them, thus, saving time while creating roles.
